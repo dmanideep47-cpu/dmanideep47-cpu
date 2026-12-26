@@ -49,7 +49,6 @@ I’m still learning these technologies, and I want my repositories to show that
 
 <br clear="right" />
 
-<sub>Coding illustration reference: <a href="https://github.com/akhilesh112606">@akhilesh112606</a>.</sub>
 
 ## 🎯 My Direction
 
